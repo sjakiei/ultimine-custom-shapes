@@ -62,3 +62,7 @@ Ultimine's own settings in `saves/<world>/serverconfig/ftbultimine-server.snbt` 
 ## Development
 
 See [docs/SETUP.md](docs/SETUP.md). Design decisions are in [docs/adr/](docs/adr/).
+
+## License
+
+MIT, see [LICENSE](LICENSE). The license file is also packed into the mod jar.
